@@ -7,3 +7,12 @@ __pycache__
 .claude
 site
 docs
+
+# macOS metadata
+._*
+**/._*
+.DS_Store
+**/.DS_Store
+
+# Assignment deliverables are not needed in the starter image
+A3/
