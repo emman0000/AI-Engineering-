@@ -1,0 +1,89 @@
+Bytecode compiled 14804 files in 132ms
+Loading café documents...
+Loaded 7 source documents.
+
+========== DATABASE COMPARISON ==========
+Baseline documents: 7
+Improved chunks:    28
+
+=================================================================
+QUESTION 1: What time does the cafe close on Friday?
+
+BASELINE — Whole-document retrieval:
+  menu_drinks.txt | distance=0.2086
+  staff_handbook.txt | distance=0.2120
+  hours_access.txt | distance=0.2253
+
+IMPROVED — Chunk retrieval:
+  Source: staff_handbook.txt | Chunk: 3 | distance=0.1935
+  Text: passage: Last order is fifteen minutes before the posted closing time. After the final customer leaves: backflush the machine, empty and rinse the drip tray, run the grinder empty, wipe the steam wands, take the cash to the safe upstairs, and put the...
+  Source: hours_access.txt | Chunk: 0 | distance=0.1986
+  Text: passage: The Wandering Kettle - Hours and Directions  WHEN WE ARE OPEN  Monday: 8:00 to 18:00 Tuesday: 8:00 to 18:00 Wednesday: closed Thursday: 8:00 to 20:00 Friday: 8:00 to 22:00 Saturday: 9:00 to 22:00 Sunday: 9:00 to 17:00  We are closed every We...
+  Source: menu_drinks.txt | Chunk: 1 | distance=0.2085
+  Text: passage: BREWED COFFEE  Pour-over, single origin, rotates weekly - $4.40 Cold brew, steeped eighteen hours - $4.00 Refill of the day's brewed coffee - $1.00  The single origin changes every Monday. In winter we lean toward Guatemalan beans with a hea...
+
+=================================================================
+QUESTION 2: Can I get oat milk in my coffee?
+
+BASELINE — Whole-document retrieval:
+  menu_drinks.txt | distance=0.1810
+  allergens.txt | distance=0.1918
+  staff_handbook.txt | distance=0.2126
+
+IMPROVED — Chunk retrieval:
+  Source: allergens.txt | Chunk: 1 | distance=0.1221
+  Text: passage: Oat milk and soy milk are both available at no extra charge, and every espresso drink can be made with either. The thick drinking chocolate is made with dairy and cannot be changed, because the recipe depends on it.  The banana bread and the...
+  Source: allergens.txt | Chunk: 0 | distance=0.1330
+  Text: passage: The Wandering Kettle - Ingredients and Dietary Notes  PLEASE TELL US  Tell the person at the register before you order. The kitchen is small and we would rather adjust a dish than apologise for one.  WITHOUT MILK  Oat milk and soy milk are b...
+  Source: menu_drinks.txt | Chunk: 2 | distance=0.1706
+  Text: passage: TEA AND OTHER THINGS  Assam with steamed milk - $3.60 Genmaicha - $3.40 Chamomile with honey - $3.50 Thick drinking chocolate - $4.80 Yuzu soda - $3.90  The drinking chocolate is our most requested item once the temperature drops below ten d...
+
+=================================================================
+QUESTION 3: Which drinks are caffeine free?
+
+BASELINE — Whole-document retrieval:
+  menu_drinks.txt | distance=0.1771
+  staff_handbook.txt | distance=0.2237
+  allergens.txt | distance=0.2352
+
+IMPROVED — Chunk retrieval:
+  Source: menu_drinks.txt | Chunk: 2 | distance=0.1699
+  Text: passage: TEA AND OTHER THINGS  Assam with steamed milk - $3.60 Genmaicha - $3.40 Chamomile with honey - $3.50 Thick drinking chocolate - $4.80 Yuzu soda - $3.90  The drinking chocolate is our most requested item once the temperature drops below ten d...
+  Source: menu_drinks.txt | Chunk: 0 | distance=0.1752
+  Text: passage: The Wandering Kettle - Drink Menu  ESPRESSO BAR  Espresso - $2.80 Americano - $3.20 Flat White - $4.00 Cafe Latte - $4.20 Mocha - $4.60  Every espresso drink is pulled from our house blend, "Harbour Fog". We roast it downstairs every Tuesday...
+  Source: allergens.txt | Chunk: 1 | distance=0.1774
+  Text: passage: Oat milk and soy milk are both available at no extra charge, and every espresso drink can be made with either. The thick drinking chocolate is made with dairy and cannot be changed, because the recipe depends on it.  The banana bread and the...
+
+=================================================================
+QUESTION 4: What food can I eat without dairy?
+
+BASELINE — Whole-document retrieval:
+  allergens.txt | distance=0.1558
+  menu_food.txt | distance=0.1752
+  menu_drinks.txt | distance=0.1891
+
+IMPROVED — Chunk retrieval:
+  Source: allergens.txt | Chunk: 1 | distance=0.1117
+  Text: passage: Oat milk and soy milk are both available at no extra charge, and every espresso drink can be made with either. The thick drinking chocolate is made with dairy and cannot be changed, because the recipe depends on it.  The banana bread and the...
+  Source: allergens.txt | Chunk: 0 | distance=0.1463
+  Text: passage: The Wandering Kettle - Ingredients and Dietary Notes  PLEASE TELL US  Tell the person at the register before you order. The kitchen is small and we would rather adjust a dish than apologise for one.  WITHOUT MILK  Oat milk and soy milk are b...
+  Source: allergens.txt | Chunk: 2 | distance=0.1586
+  Text: passage: WITHOUT WHEAT  We have no gluten free bread. The rice porridge and the soup of the day are usually safe, but the soup sometimes uses a stock that contains barley, so ask on the day. Pastries all contain wheat.  NUTS  Almond croissants are ma...
+
+=================================================================
+QUESTION 5: Are dogs allowed at the cafe?
+
+BASELINE — Whole-document retrieval:
+  faq.txt | distance=0.2221
+  menu_drinks.txt | distance=0.2326
+  allergens.txt | distance=0.2485
+
+IMPROVED — Chunk retrieval:
+  Source: faq.txt | Chunk: 2 | distance=0.1850
+  Text: passage: Cash, all the usual contactless cards, and the two common QR payment apps. We do not accept cheques or foreign currency. There is no minimum spend for card payment and we do not add a service charge.  ANIMALS  Dogs are welcome on the small t...
+  Source: allergens.txt | Chunk: 1 | distance=0.2180
+  Text: passage: Oat milk and soy milk are both available at no extra charge, and every espresso drink can be made with either. The thick drinking chocolate is made with dairy and cannot be changed, because the recipe depends on it.  The banana bread and the...
+  Source: menu_drinks.txt | Chunk: 0 | distance=0.2284
+  Text: passage: The Wandering Kettle - Drink Menu  ESPRESSO BAR  Espresso - $2.80 Americano - $3.20 Flat White - $4.00 Cafe Latte - $4.20 Mocha - $4.60  Every espresso drink is pulled from our house blend, "Harbour Fog". We roast it downstairs every Tuesday...
+
+========== EXPERIMENT COMPLETE ==========
